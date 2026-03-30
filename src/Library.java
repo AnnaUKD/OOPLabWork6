@@ -6,6 +6,7 @@ public class Library {
     private String address;
     private int foundedYear;
     private List<Department> departments = new ArrayList<>();
+    private List<Reader> readers = new ArrayList<>();
 
     public Library(String name, String address, int foundedYear) {
         this.name = name;
@@ -16,12 +17,26 @@ public class Library {
     public void addDepartment(Department department) {
         departments.add(department);
     }
-
     public void removeDepartment(Department department) {
         departments.remove(department);
     }
+    public List<Department> getDepartments() {
+        return departments;
+    }
 
-    public List<Department> getDepartments() { return departments; }
+    public void addReader(Reader reader) {
+        readers.add(reader);
+        System.out.println("Читача \"" + reader + "\" додано до бібліотеки");
+    }
+
+    public void removeReader(Reader reader) {
+        readers.remove(reader);
+        System.out.println("Читача \"" + reader + "\" видалено з бібліотеки");
+    }
+
+    public List<Reader> getReaders() {
+        return readers;
+    }
 
     @Override
     public String toString() {

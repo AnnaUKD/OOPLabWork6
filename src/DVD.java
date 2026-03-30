@@ -10,4 +10,8 @@ public class DVD extends Book {
         return dvdFormat;
     }
 
+    @Override
+    public String toString() {
+        return super.toString() + " [DVD, формат: " + dvdFormat + "]";
+    }
 }

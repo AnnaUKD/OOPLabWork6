@@ -20,7 +20,9 @@ public class Department {
     }
 
     public String getName() { return name; }
-    public List<Book> getBooks() { return books; }
+    public List<Book> getBooks() {
+        return books;
+    }
 
     @Override
     public String toString() {

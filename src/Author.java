@@ -9,7 +9,6 @@ public class Author {
         this.birthDate = birthDate;
     }
 
-
     public String getFirstName() {
         return firstName;
     }
